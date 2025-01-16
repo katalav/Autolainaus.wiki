@@ -22,5 +22,4 @@ class MainWindow(QtWidgets.QMainWindow, Ui_MainWindow):
         self.ui = Ui_MainWindow()
 
         # Kutsutaan käyttöliittymän muodostusmetodia setupUi
-        self.ui.setupUi(self)
-´´´
+        self.ui.setupUi(self)´´´

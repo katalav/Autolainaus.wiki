@@ -1,6 +1,3 @@
-#python-kielelle käännetty UI-tiedosto
-
-`````
 `# PYSIDE6-MALLINE SOVELLUKSEN PÄÄIKKUNAN LUOMISEEN`
 `# KÄÄNNETYSTÄ KÄYTTÖLIITTYMÄTIEDOSTOSTA (mainWindow_ui.py)`
 `# =====================================================`
@@ -26,4 +23,3 @@
 
         `# Kutsutaan käyttöliittymän muodostusmetodia setupUi`
         `self.ui.setupUi(self)`
-`´´´`
